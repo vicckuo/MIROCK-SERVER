@@ -22,7 +22,7 @@ export const vendorConfigs = {
                     },
                     {
                         platform: "instagram",
-                        url: "https://www.instagram.com/mirock.nyc/",
+                        url: "https://www.instagram.com/mirock.events/",
                     },
                     {
                         platform: "youtube",
